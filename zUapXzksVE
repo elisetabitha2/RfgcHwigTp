@@ -1,0 +1,21 @@
+```python
+import random
+
+# Tạo một list chứa các số ngẫu nhiên từ 1 đến 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# In ra list số ngẫu nhiên vừa tạo
+print("Random numbers:", random_numbers)
+
+# Sắp xếp list theo thứ tự tăng dần
+sorted_numbers = sorted(random_numbers)
+
+# In ra list sau khi được sắp xếp
+print("Sorted numbers:", sorted_numbers)
+
+# Tính tổng các số trong list
+total = sum(random_numbers)
+
+# In ra tổng các số
+print("Total:", total)
+```
